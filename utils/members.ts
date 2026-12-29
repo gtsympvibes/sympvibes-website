@@ -85,9 +85,19 @@ export const members = [
         name: "Carter Daniels",
         voicePart: "Bass",
         perc: false,
-        position: undefined,
+        position: "Co-Music Director",
         semJoined: "Fall '25",
         imagePath: "/members/Carter2.png",
         bio: "Carter is a 1st year transfer student from Oglethorpe University. Beyond having the ability to sing some extremely low notes, he spends his time outside of the group commentating for get the Georgia Tech hockey team.",
     },
+    {
+        name: "Daniel Crenshaw",
+        voicePart: "Baritone",
+        perc: false,
+        position: "Co-Music Director",
+        semJoined: "Spring '26",
+        imagePath: "/members/daniel.jpg",
+        bio: "Just Vibing"
+    },
+
 ];
