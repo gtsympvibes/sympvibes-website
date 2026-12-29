@@ -1,8 +1,12 @@
 /** Alumni roster, to be updated each semester, used in the members page. */
 export const alumni = [
     {
+        year: "2026",
+        names: "Seth Kinoshita, Nicholas Oselette, William Goldsmith, Wesley Lanter",
+    },
+    {
         year: "2025",
-        names: "Reetesh Sudhakar, Donovan Sheppard, Evan Smallwood, Daryn Roberts",
+        names: "Reetesh Sudhakar, Donovan Sheppard, Evan Smallwood, Daryn Roberts, Ben Bond",
     },
     {
         year: "2024",
