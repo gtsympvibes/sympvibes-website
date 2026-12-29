@@ -23,23 +23,15 @@ export default function HomePage() {
                 <Paper withBorder radius="md" shadow="md" bg={"white"} w="75%" p="sm">
                     <Center>
                         <Text ta="center" size="lg" c="black" fw={400}>
-                            Our Fall 2025 concert dates are here! Our first concert is on Friday, November 21st at{" "}
+                            We've wrapped up our{" "}
                             <Text span inherit fw={700} c="black">
-                                7:00 PM
-                            </Text>{" "}
-                            at{" "}
-                            <Text span inherit fw={700} c="black">
-                                East Architecture 123
+                                Fall 2026 concerts
                             </Text>
-                            . Our second concert is on Saturday, November 22nd at{" "}
+                            , and we're curretnly preparing for our {" "}
                             <Text span inherit fw={700} c="black">
-                                12:00 PM
-                            </Text>{" "}
-                            at{" "}
-                            <Text span inherit fw={700} c="black">
-                                East Architecture 123
+                                Spring 2027 concerts
                             </Text>
-                            . We hope to see you there!
+                            ! Please check back at a later date for more info!
                         </Text>
                     </Center>
                 </Paper>
@@ -73,17 +65,17 @@ export default function HomePage() {
                 <Text ta="justify" c="dimmed">
                     Some previous songs from our set list include{" "}
                     <Text span inherit c="black">
-                        Watermelon Sugar
+                        Runaway Baby
                     </Text>{" "}
-                    by Harry Styles,{" "}
+                    by Bruno Mars,{" "}
                     <Text span inherit c="black">
-                        Misty Mountains
+                        Rains of Castemere
                     </Text>{" "}
-                    from The Hobbit, and{" "}
+                    from Game of Thrones, and{" "}
                     <Text span inherit c="black">
-                        Cheyenne
+                        Before You Go
                     </Text>{" "}
-                    by Jason Derulo. Each song is arranged by one (or more) of our members, and we love to showcase our
+                    by Lewis Capaldi. Each song is arranged by one (or more) of our members, and we love to showcase our
                     creativity! Make sure to check out our next concert to hear our latest arrangements.
                 </Text>
             </Stack>
