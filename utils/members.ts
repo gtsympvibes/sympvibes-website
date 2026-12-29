@@ -24,7 +24,7 @@ export const members = [
         perc: true,
         position: "Assistant Music Director",
         semJoined: "Fall '26",
-        imagePath: "/members/jase.jpeg",
+        imagePath: "/members/jase.jpg",
         bio: "Jase has a background in musical theatre, band, and music performance. He's interested in a cappella, vocal arranging, and exploring different styles of music. He's also like suuuper tall."
     },
     {
